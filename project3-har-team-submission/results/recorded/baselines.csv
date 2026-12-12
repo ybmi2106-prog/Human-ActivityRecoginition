@@ -1,0 +1,5 @@
+model,val_accuracy,val_macro_f1,train_time_s,predict_time_s,model_size_mb
+Majority class,0.1849,0.052,0.0004,0.0,0.0002
+Logistic Regression,0.9568,0.9533,8.3434,0.0108,0.0587
+LinearSVC,0.9568,0.9555,9.2381,0.0091,0.0586
+BernoulliNB,0.818,0.8147,0.5948,0.0169,0.0856

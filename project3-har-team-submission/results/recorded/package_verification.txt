@@ -1,0 +1,6 @@
+PASS: notebook schema, clean outputs and Python syntax
+PASS: recorded participant split is disjoint and complete
+PASS: recorded experiment count and model selection rule
+PASS: recorded test window counts and weighted accuracy consistency
+PASS: 17 recorded PNG figures decode
+Scope: static/package checks only; full ML training not executed.

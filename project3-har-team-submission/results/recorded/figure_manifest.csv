@@ -1,0 +1,18 @@
+file,original_cell_number,provenance
+01-class-distribution.png,16,Saved notebook output
+01-windows-per-participant.png,18,Saved notebook output
+01-row-similarity.png,21,Saved notebook output
+01-walking-by-participant.png,22,Saved notebook output
+01-correlation-heatmap.png,26,Saved notebook output
+01-pca-explained-variance.png,28,Saved notebook output
+01-pca-2d.png,29,Saved notebook output
+02-baseline-comparison.png,56,Historical Logistic Regression comparison
+03-tiny-subset.png,71,Saved notebook output
+04-activations.png,76,Saved notebook output
+04-optimizers.png,78,Saved notebook output
+04-lr-finder.png,80,Saved notebook output
+04-schedules.png,81,Saved notebook output
+04-regularisation.png,83,Saved notebook output
+05-validation-confusion.png,93,Saved notebook output
+06-per-participant.png,99,Saved notebook output
+07-test-confusion.png,104,Saved notebook output

@@ -1,0 +1,84 @@
+Recorded outputs from the supplied notebook (not a new training run).
+
+Original cell 9
+Official train: (7352, 561) | participants: 21
+Official test:  (2947, 561) | participants: 9
+Total examples: 10299
+Participants in both train and test: set()
+
+
+Original cell 11
+Missing values (whole dataset): 0
+Smallest value: -1.0 | Largest value: 1.0
+Features outside [-1, 1]: 0
+Constant features (std = 0): 0
+
+Exactly duplicated rows: 0
+
+Exactly duplicated feature columns: 21
+
+
+Original cell 31
+Training participants:   15 [5, 6, 7, 11, 14, 16, 17, 19, 21, 22, 23, 26, 28, 29, 30]
+Validation participants: 6 [1, 3, 8, 15, 25, 27]
+Test participants:       9 [2, 4, 9, 10, 12, 13, 18, 20, 24]
+No participant overlap between partitions: OK
+
+
+Original cell 35
+Train after scaling:      mean of feature means = 0.0 | mean of feature stds = 1.0
+Validation after scaling: mean of feature means = -0.0142 | mean of feature stds = 0.9382
+
+
+Original cell 64
+Pipeline checks passed.
+Training mean -0.0000, std 1.0000 | Validation mean -0.0142, std 0.9571
+Participant ID is not among the 561 inputs.
+
+
+Original cell 66
+Expected ln(6):                     1.7918
+Observed, random initial weights:   2.2125  (accuracy 0.180)
+Observed, zero output layer:        1.7918
+
+
+Original cell 68
+         relative weight change  all finite
+layer                                      
+Dense 1                  0.2067        True
+Dense 2                  0.0839        True
+Dense 3                  0.1001        True
+
+Training loss, epochs 1-5: [0.276, 0.0851, 0.0678, 0.0523, 0.0453]
+
+
+Original cell 71
+After 100 epochs on 30 windows: loss 0.000418 | accuracy 1.000
+
+<Figure size 1100x350 with 2 Axes>
+
+Original cell 105
+Error rate by participant and activity:
+activity     LAYING  SITTING  STANDING  WALKING  WALKING_DOWNSTAIRS  WALKING_UPSTAIRS
+participant                                                                          
+2              0.00     0.17      0.00     0.00                0.00              0.00
+4              0.00     0.10      0.05     0.00                0.04              0.10
+9              0.00     0.36      0.11     0.00                0.00              0.12
+10             0.17     0.39      0.02     0.08                0.00              0.21
+12             0.00     0.45      0.00     0.06                0.07              0.00
+13             0.00     0.08      0.00     0.00                0.13              0.00
+18             0.00     0.14      0.00     0.00                0.25              0.00
+20             0.00     0.24      0.01     0.02                0.36              0.00
+24             0.00     0.03      0.04     0.00                0.00              0.02
+
+Total errors: 199 of 2947
+Median confidence when right: 0.9999 | when wrong: 0.8553
+Share of errors made with more than 90% confidence: 0.447
+
+
+Original cell 116
+MC dropout validation accuracy: 0.9577
+Mean spread when right: 0.0356 | when wrong: 0.2101
+
+
+No saved output for direct gradient check, calibrated SVC or deployment equivalence; rerun required.
